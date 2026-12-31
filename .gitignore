@@ -1,0 +1,12 @@
+/build/
+/dist/
+/data/
+/nbproject/private/
+*.class
+.env
+*.wav
+*.WAV
+*.log
+
+/.idea/
+*.iml

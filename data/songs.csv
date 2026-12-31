@@ -1,0 +1,6 @@
+id,title,artist,genre,description,releaseDate,durationSeconds,addedAt,audioPath
+"S01","Ember","Luma","Pop","","2024-03-01","210","2025-01-20T10:00",""
+"S02","Coast","Mira","Jazz","","2022-08-10","180","2025-01-21T10:00",""
+"S03","Ember","Vale","Rock","","2023-02-14","240","2025-01-22T10:00",""
+"S04","Rain","Luma","Pop","","2024-03-01","120","2025-01-23T10:00",""
+"S05","Skyline","Nori","Folk","","2025-01-20","210","2025-01-24T10:00",""
